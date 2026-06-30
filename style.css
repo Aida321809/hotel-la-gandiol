@@ -694,3 +694,87 @@ textarea.form-control{
     width: 100%;
     filter: grayscale(20%);
 }
+/* ==========================
+   HERO BUTTONS
+========================== */
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.hero-buttons .btn{
+    padding:15px 35px;
+    border-radius:50px;
+    min-width:240px;
+    font-size:1.1rem;
+}
+@media (max-width:768px){
+
+    .hero-buttons{
+        flex-direction:column;
+        width:100%;
+        gap:15px;
+    }
+
+    .hero-buttons .btn{
+        width:100%;
+        max-width:320px;
+        margin:0 auto;
+    }
+
+}@media (max-width:576px){
+
+    .hero-section{
+        padding:120px 15px 80px;
+        height:auto;
+        min-height:100vh;
+    }
+
+    .hero-title{
+        font-size:2.2rem;
+        line-height:1.2;
+    }
+
+    .hero-text{
+        font-size:1rem;
+        padding:0 10px;
+    }
+
+    .hero-buttons .btn{
+        max-width:100%;
+        font-size:1rem;
+        padding:14px 20px;
+    }
+
+}img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}@media (max-width:768px){
+
+    .reservation-box{
+        padding:25px 18px;
+    }
+
+    .reservation-box .btn{
+        width:100%;
+    }
+
+}
+@media (max-width:768px){
+
+    .room-content .d-flex{
+        flex-direction:column;
+        align-items:flex-start !important;
+        gap:15px;
+    }
+
+    .room-content .btn{
+        width:100%;
+    }
+
+}
