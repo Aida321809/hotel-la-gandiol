@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Gandiol Hôtel</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold logo" href="#">
+                La Gandiol
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#chambres">Chambres</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reservation">Réservation</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <a href="#reservation" class="btn btn-gold">
+                    Réserver
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="accueil" class="hero-section d-flex align-items-center">
+        <div class="container text-center text-white">
+
+            <h1 class="display-2 fw-bold hero-title">
+                Bienvenue à La Gandiol
+            </h1>
+
+            <p class="lead hero-text mt-4">
+                Découvrez le luxe, le confort et l’élégance dans un hôtel moderne au Sénégal.
+            </p>
+
+            <div class="mt-5">
+                <a href="#reservation" class="btn btn-gold btn-lg px-5 me-3">
+                    Réserver une chambre
+                </a>
+
+                <a href="#services" class="btn btn-outline-light btn-lg px-5">
+                    Découvrir
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-5 section-padding">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Nos Services Premium</h2>
+                <p class="section-subtitle">
+                    Tout le confort moderne pour un séjour exceptionnel.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="service-card text-center">
+                        <i class="bi bi-water"></i>
+                        <h4>Piscine Luxe</h4>
+                        <p>Piscine moderne avec espace détente et vue magnifique.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-card text-center">
+                        <i class="bi bi-cup-hot"></i>
+                        <h4>Restaurant Gastronomique</h4>
+                        <p>Des plats raffinés préparés par des chefs professionnels.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-card text-center">
+                        <i class="bi bi-wifi"></i>
+                        <h4>Wi-Fi Ultra Rapide</h4>
+                        <p>Internet gratuit disponible dans tout l’hôtel.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+<section class="py-5 bg-light">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="section-title">Pourquoi Choisir La Gandiol ?</h2>
+            <p class="section-subtitle">
+                Une expérience unique entre luxe et confort.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-lg h-100 text-center p-4 rounded-4">
+                    <i class="bi bi-stars display-4 text-warning"></i>
+                    <h4 class="mt-3">Service 5 Étoiles</h4>
+                    <p>
+                        Un personnel professionnel disponible 24h/24.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-lg h-100 text-center p-4 rounded-4">
+                    <i class="bi bi-geo-alt display-4 text-warning"></i>
+                    <h4 class="mt-3">Emplacement Idéal</h4>
+                    <p>
+                        Situé dans un endroit calme et sécurisé.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-lg h-100 text-center p-4 rounded-4">
+                    <i class="bi bi-cup-straw display-4 text-warning"></i>
+                    <h4 class="mt-3">Cuisine Premium</h4>
+                    <p>
+                        Des plats locaux et internationaux raffinés.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <div class="card border-0 shadow-lg h-100 text-center p-4 rounded-4">
+                    <i class="bi bi-shield-check display-4 text-warning"></i>
+                    <h4 class="mt-3">Sécurité Totale</h4>
+                    <p>
+                        Surveillance et sécurité disponibles 24/7.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- GALERIE -->
+<section class="py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="section-title">Galerie</h2>
+            <p class="section-subtitle">
+                Découvrez l’ambiance élégante de notre hôtel.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+                     class="img-fluid rounded-4 shadow">
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+                     class="img-fluid rounded-4 shadow">
+            </div>
+
+            <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+                     class="img-fluid rounded-4 shadow">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- CHAMBRES -->
+    <section id="chambres" class="rooms-section py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Nos Chambres</h2>
+                <p class="section-subtitle">
+                    Des chambres élégantes pour votre confort.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="room-card">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Chambre">
+
+                        <div class="room-content">
+                            <h4>Suite Deluxe</h4>
+                            <p>Vue sur mer, lit king size et service premium.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">120€ / nuit</span>
+                                <button class="btn btn-dark">Réserver</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="room-card">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" alt="Chambre">
+
+                        <div class="room-content">
+                            <h4>Suite Présidentielle</h4>
+                            <p>Le luxe absolu avec espace VIP et jacuzzi.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">250€ / nuit</span>
+                                <button class="btn btn-dark">Réserver</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="room-card">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="Chambre">
+
+                        <div class="room-content">
+                            <h4>Chambre Familiale</h4>
+                            <p>Parfaite pour les familles et les longs séjours.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="price">90€ / nuit</span>
+                                <button class="btn btn-dark">Réserver</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section id="reservation" class="reservation-section py-5">
+        <div class="container">
+
+            <div class="reservation-box">
+                <div class="text-center mb-5">
+                    <h2 class="section-title text-white">Réservation </h2>
+                    <p class="text-light">
+                        Réservez votre chambre facilement en quelques secondes.
+                    </p>
+                </div>
+
+                <form>
+                    <div class="row g-3">
+
+                        <div class="col-md-3">
+                            <input type="text" class="form-control" placeholder="Nom complet">
+                        </div>
+
+                        <div class="col-md-3">
+                            <input type="date" class="form-control">
+                        </div>
+
+                        <div class="col-md-3">
+                            <input type="date" class="form-control">
+                        </div>
+
+                        <div class="col-md-3">
+                            <select class="form-select">
+                                <option>1 Personne</option>
+                                <option>2 Personnes</option>
+                                <option>3 Personnes</option>
+                                <option>4 Personnes</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12 text-center mt-4">
+                            <button class="btn btn-gold btn-lg px-5">
+                                Confirmer la réservation
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEMOIGNAGES -->
+<section class="testimonials py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="section-title">Avis de Nos Clients</h2>
+            <p class="section-subtitle">
+                Découvrez l’expérience vécue par nos visiteurs.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="testimonial-card">
+                    <div class="stars mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        “Un hôtel magnifique avec un service exceptionnel. 
+                        Les chambres sont luxueuses et très confortables.”
+                    </p>
+
+                    <h5 class="mt-4">— Fatou Ndiaye</h5>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="testimonial-card">
+                    <div class="stars mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        “La piscine et le restaurant sont incroyables. 
+                        Je recommande fortement cet hôtel.”
+                    </p>
+
+                    <h5 class="mt-4">— Moussa Diop</h5>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="testimonial-card">
+                    <div class="stars mb-3">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        “Le meilleur séjour que j’ai passé au Sénégal. 
+                        Personnel très accueillant.”
+                    </p>
+
+                    <h5 class="mt-4">— Aminata Fall</h5>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- EQUIPEMENTS -->
+<section class="py-5">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+                     class="img-fluid rounded-4 shadow-lg">
+            </div>
+
+            <div class="col-lg-6 mt-5 mt-lg-0">
+
+                <h2 class="section-title">
+                    Des Équipements Modernes
+                </h2>
+
+                <p class="text-muted mt-4">
+                    Profitez d’un confort exceptionnel avec des équipements
+                    haut de gamme adaptés à tous vos besoins.
+                </p>
+
+                <div class="row mt-4">
+
+                    <div class="col-6 mb-4">
+                        <h5>
+                            <i class="bi bi-wifi text-warning"></i>
+                            Wi-Fi Gratuit
+                        </h5>
+                    </div>
+
+                    <div class="col-6 mb-4">
+                        <h5>
+                            <i class="bi bi-tv text-warning"></i>
+                            Smart TV
+                        </h5>
+                    </div>
+
+                    <div class="col-6 mb-4">
+                        <h5>
+                            <i class="bi bi-snow text-warning"></i>
+                            Climatisation
+                        </h5>
+                    </div>
+
+                    <div class="col-6 mb-4">
+                        <h5>
+                            <i class="bi bi-car-front text-warning"></i>
+                            Parking
+                        </h5>
+                    </div>
+
+                </div>
+
+                <a href="#reservation" class="btn btn-gold mt-3 px-4">
+                    Réserver Maintenant
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-5 section-padding">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="section-title">Contact</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+
+                    <form class="contact-form">
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Votre nom">
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Votre email">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea rows="6" class="form-control" placeholder="Votre message"></textarea>
+                        </div>
+
+                        <button class="btn btn-dark px-5">
+                            Envoyer
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPS -->
+<section class="map-section">
+
+    <div class="container-fluid p-0">
+
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3839.0819298244796!2d-16.529908325089032!3d15.799633384841503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xeeaab9305e58553%3A0x79350563ae2b2dcc!2sHotelgandiol!5e0!3m2!1sfr!2ssn!4v1778525407912!5m2!1sfr!2ssn"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- STATISTIQUES -->
+<section class="py-5 bg-dark text-white">
+    <div class="container">
+        <div class="row text-center">
+
+            <div class="col-md-3">
+                <h2 class="fw-bold">120+</h2>
+                <p>Chambres Luxueuses</p>
+            </div>
+
+            <div class="col-md-3">
+                <h2 class="fw-bold">5000+</h2>
+                <p>Clients Satisfaits</p>
+            </div>
+
+            <div class="col-md-3">
+                <h2 class="fw-bold">15+</h2>
+                <p>Années d’Expérience</p>
+            </div>
+
+            <div class="col-md-3">
+                <h2 class="fw-bold">24/7</h2>
+                <p>Service Disponible</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+   <footer class="footer bg-dark text-white pt-5 pb-4">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-lg-4 mb-4">
+                <h3 class="text-warning">
+                    La Gandiol
+                </h3>
+
+                <p class="mt-3">
+                    Découvrez un hôtel moderne alliant
+                    luxe, confort et élégance au Sénégal.
+                </p>
+            </div>
+
+            <div class="col-lg-4 mb-4">
+                <h4>Liens Rapides</h4>
+
+                <ul class="list-unstyled mt-3">
+
+                    <li class="mb-2">
+                        <a href="#accueil" class="text-white text-decoration-none">
+                            Accueil
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="#services" class="text-white text-decoration-none">
+                            Services
+                        </a>
+                    </li>
+
+                    <li class="mb-2">
+                        <a href="#chambres" class="text-white text-decoration-none">
+                            Chambres
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+            <div class="col-lg-4 mb-4">
+
+                <h4>Suivez-nous</h4>
+
+                <div class="mt-3 d-flex gap-3">
+
+                    <a href="#" class="text-white">
+                        <i class="bi bi-facebook fs-3"></i>
+                    </a>
+
+                    <a href="#" class="text-white">
+                        <i class="bi bi-instagram fs-3"></i>
+                    </a>
+
+                    <a href="#" class="text-white">
+                        <i class="bi bi-twitter-x fs-3"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr class="border-light">
+
+        <div class="text-center">
+            © 2026 La Gandiol Hôtel — Tous droits réservés
+        </div>
+
+    </div>
+
+</footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <a href="#" class="back-top">
+    <i class="bi bi-arrow-up"></i>
+</a>
+
+
+
+</body>
+</html>
